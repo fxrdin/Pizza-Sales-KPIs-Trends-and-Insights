@@ -6,7 +6,7 @@
 
 **Which pizza led sales?** The answer depends on the metric. Classic Deluxe sold the most pizzas (2,453), while Thai Chicken earned the most revenue (43,434.25) despite ranking fifth by quantity. I compared both measures so a manager could distinguish demand for ingredients from each product’s contribution to sales.
 
-[![Power BI report showing order trends, category volume and revenue by pizza size](https://raw.githubusercontent.com/fardiiin/fardiiin.github.io/main/assets/02.jpg)](Vizualizations.pdf)
+[![Power BI report showing order trends, category volume and revenue by pizza size](https://raw.githubusercontent.com/fxrdin/fxrdin.github.io/main/assets/02.jpg)](Vizualizations.pdf)
 
 ## Sales at a glance
 
@@ -36,4 +36,4 @@ The [source dataset](https://drive.google.com/drive/folders/17U0ah6Q4MJM_wIn_Xl4
 
 ---
 
-[Fardin Islam Mahin](https://fardiiin.github.io/) · [More projects](https://fardiiin.github.io/#work)
+[Fardin Islam Mahin](https://fxrdin.github.io/) · [More projects](https://fxrdin.github.io/#work)
